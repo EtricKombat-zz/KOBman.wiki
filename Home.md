@@ -18,5 +18,10 @@
 <tr><td>7.</td><td><a href="https://wiki.hyperledger.org/pages/viewpage.action?pageId=31195277">Internship project proposal with Hyperledger Foundation</a></td><td>Proposal to Hyerledger Indy</td></tr>
 
 
+<tr><td>8.</td><td><a href="https://github.com/EtricKombat/raspberry-pi-dramble">pi-dramble</a></td><td>note on raspberry-pi-dramble</td></tr>
+
+
+
+
 
 </table>
