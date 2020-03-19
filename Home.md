@@ -15,6 +15,8 @@
 <tr><td>6.</td><td><a href="https://github.com/hyperledger-archives/education/blob/master/LFS171x/docs/introduction-to-hyperledger-indy.md#identifiers-user-ids-and-passwords">Hyerledger Indy</a></td><td>Write up on Hyperledger Indy</td></tr>
 
 
+<tr><td>7.</td><td><a href="https://wiki.hyperledger.org/pages/viewpage.action?pageId=31195277">Internship project proposal with Hyperledger Foundation</a></td><td>Proposal to Hyerledger Indy</td></tr>
+
 
 
 </table>
