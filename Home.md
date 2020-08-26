@@ -17,6 +17,10 @@
 
 <tr><td>5.</td><td><a href="https://chat.hyperledger.org/channel/community-india">Hyperledger India Chat</a></td><td>Rocket Chat</td></tr>
 
+<tr><td>6.</td><td><a href="https://www.w3.org/TR/did-core/">DID</a></td><td>DID</td></tr>
+
+<tr><td>7.</td><td><a href="https://wiki.hyperledger.org/display/CP/Hyperledger+India+Chapter?show-miniview">Hyperledger India Chapter</a></td><td>Hyperledger India Chapter</td></tr>
+
 
 
 </table>
