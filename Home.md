@@ -15,6 +15,7 @@
 <tr><td>4.</td><td><a href="https://wiki.hyperledger.org/pages/viewpage.action?pageId=31202976">Internship/Hyperledger Foundation</a></td><td>Proposal to Hyerledger TimeLine</td></tr>
 
 
+<tr><td>5.</td><td><a href="https://chat.hyperledger.org/channel/community-india">Hyperledger India Chat</a></td><td>Rocket Chat</td></tr>
 
 
 
