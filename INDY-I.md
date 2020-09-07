@@ -13,3 +13,11 @@ indy-plenum   :   https://github.com/hyperledger/indy-plenum
 indy-hipe   : https://github.com/hyperledger/indy-hipe
 
 indy-vdr    : https://github.com/hyperledger/indy-vdr
+
+indy-test-automation:  https://github.com/hyperledger/indy-test-automation
+
+indy-node-monitor:  https://github.com/hyperledger/indy-node-monitor
+
+indy-docs : https://github.com/hyperledger/indy-docs
+
+indy-did-method : https://github.com/hyperledger/indy-did-method
