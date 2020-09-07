@@ -3,6 +3,8 @@ https://github.com/sovrin-foundation
 
 https://github.com/hyperledger/aries
 
+https://github.com/bcgov/TheOrgBook/blob/master/README.md
+
 https://trinsic.id/
 
 
@@ -15,6 +17,6 @@ https://github.com/hyperledger-archives/education/blob/master/LFS171x/docs/intro
 
 https://courses.edx.org/courses/course-v1:LinuxFoundationX+LFS173x+1T2020/course/
 
-https://vonx.io/how_to/iiwbook
+Demo-1 -Web App Sample - Email Verification Service : https://vonx.io/how_to/iiwbook
 
 
