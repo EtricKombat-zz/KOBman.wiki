@@ -8,3 +8,8 @@ indy-sdk          :  https://github.com/hyperledger/indy-sdk
 
 indy-node         :   https://github.com/hyperledger/indy-node
 
+indy-plenum   :   https://github.com/hyperledger/indy-plenum
+
+indy-hipe   : https://github.com/hyperledger/indy-hipe
+
+indy-vdr    : https://github.com/hyperledger/indy-vdr
