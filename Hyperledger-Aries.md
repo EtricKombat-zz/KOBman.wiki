@@ -1,13 +1,29 @@
 
 
 <table>
-<tr><th>No:</th><th>Topic   </th><th>Description</th></tr>
-<tr><td>1.</td><td><a href="https://github.com/bcgov/aries-vcr">aries-vcr</a></td><td>Hyperledger Indy Catalyst is a set of application level software components designed to accelerate the adoption of trustworthy entity to entity communications.</td></tr>
+<tr><th>No:</th><th>Topic   </th><th>Description</th><th>Languages</th></tr>
 
-<tr><td>1.</td><td><a href="https://github.com/bcgov/aries-vcr">aries-vcr</a></td><td>Hyperledger Indy Catalyst is a set of application level software components designed to accelerate the adoption of trustworthy entity to entity communications.</td></tr>
+<tr><td>1.</td><td><a href="https://github.com/bcgov/aries-vcr">aries-vcr</a></td><td>Hyperledger Indy Catalyst is a set of application level software components designed to accelerate the adoption of trustworthy entity to entity communications.</td><td><a href="http://api.github.com/repos/bcgov/aries-vcr/languages">Languages used</a></td></tr>
+
+<tr><td>2.</td><td><a href="https://github.com/hyperledger/aries-mobileagent-xamarin">aries-mobileagent-xamarin</a></td><td></td><td><a href="http://api.github.com/repos/hyperledger/aries-mobileagent-xamarin/languages">Languages used</a></td></tr>
+
+<tr><td>3.</td><td><a href="https://github.com/hyperledger/aries-agent-test-harness">aries-agent-test-harness</a></td><td>Aries agent test framework, with agent backchannel support</td><td><a href="http://api.github.com/repos/hyperledger/aries-agent-test-harness/languages">Languages used</a></td></tr>
+
+<tr><td>4.</td><td><a href="https://github.com/hyperledger/aries-acapy-plugin-toolbox">aries-acapy-plugin-toolbox</a></td><td>Hyperledger Aries</td><td><a href="http://api.github.com/repos/hyperledger/aries-acapy-plugin-toolbox/languages">Languages used</a></td></tr>
+
+<tr><td>5.</td><td><a href="https://github.com/hyperledger/aries-toolbox">aries-toolbox</a></td><td>tool for interacting with Agents</td><td><a href="http://api.github.com/repos/hyperledger/aries-toolbox/languages">Languages used</a></td></tr>
 
 
+<tr><td>6.</td><td><a href="https://github.com/hyperledger/aries-protocol-test-suite">aries-protocol-test-suite</a></td><td><a href="http://api.github.com/repos/hyperledger/aries-protocol-test-suite/languages">Languages used</a></td></tr>
 
+<tr><td>7.</td><td><a href="">aries-</a></td><td></td><td><a href="">Languages used</a></td></tr>
+<tr><td>8.</td><td><a href="">aries-</a></td><td></td><td><a href="">Languages used</a></td></tr>
+<tr><td>9.</td><td><a href="">aries-</a></td><td></td><td><a href="">Languages used</a></td></tr>
+<tr><td>10.</td><td><a href="">aries-</a></td><td></td><td><a href="">Languages used</a></td></tr>
+
+<td><a href="">Languages used</a></td>
+
+http://api.github.com/repos/hyperledger/aries-protocol-test-suite/languages
 
 </table>
 
