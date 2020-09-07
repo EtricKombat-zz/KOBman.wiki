@@ -14,9 +14,9 @@
 <tr><td>5.</td><td><a href="https://github.com/hyperledger/aries-toolbox">aries-toolbox</a></td><td>tool for interacting with Agents</td><td><a href="http://api.github.com/repos/hyperledger/aries-toolbox/languages">Languages used</a></td></tr>
 
 
-<tr><td>6.</td><td><a href="https://github.com/hyperledger/aries-protocol-test-suite">aries-protocol-test-suite</a></td><td><a href="http://api.github.com/repos/hyperledger/aries-protocol-test-suite/languages">Languages used</a></td></tr>
+<tr><td>6.</td><td><a href="https://github.com/hyperledger/aries-protocol-test-suite">aries-protocol-test-suite</a></td><td></td><td><a href="http://api.github.com/repos/hyperledger/aries-protocol-test-suite/languages">Languages used</a></td></tr>
 
-<tr><td>7.</td><td><a href="https://github.com/bcgov/aries-cloudagent-container">aries-cloudagent-container</a></td><td>Runnable Docker image for the Hyperledger Aries Cloudagent</td><td><a href="http://api.github.com/repos/hyperledger/aries-cloudagent-container/languages">Languages used</a></td></tr>
+<tr><td>7.</td><td><a href="https://github.com/bcgov/aries-cloudagent-container">aries-cloudagent-container</a></td><td>Runnable Docker image for the Hyperledger Aries Cloudagent</td><td><a href="https://api.github.com/repos/bcgov/aries-cloudagent-container/languages">Languages used</a></td></tr>
 
 <tr><td>8.</td><td><a href="https://github.com/ayanworks/ARNIMA">ARNIMA</a></td><td></td><td><a href="http://api.github.com/repos/ayanworks/ARNIMA/languages">Languages used</a></td></tr>
 
