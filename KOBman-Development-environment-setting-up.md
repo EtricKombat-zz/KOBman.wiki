@@ -1,7 +1,5 @@
 
 
-# Steps to set up KOBman 
-
 _________________________________________________________
 
 **Step 1 :** Download Virtual box
@@ -22,11 +20,16 @@ Link : https://releases.ubuntu.com/18.04.5/
 
 _________________________________________________________
 
-**Step 3 :** Download Ubuntu 18.04 LTS ISO
+**Step 3 :** Install Ubuntu 18.04 LTS in your Virtualbox
 
+    -Make sure to choose english keyboard layout
 
 https://www.youtube.com/watch?v=QbmRXJJKsvs
 
 
 
 _________________________________________________________
+
+
+
+If you have queries related to the same please pose it in the issue section 
