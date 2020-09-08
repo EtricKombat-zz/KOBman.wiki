@@ -20,13 +20,13 @@ Link : https://releases.ubuntu.com/18.04.5/
 
 _________________________________________________________
 
-**Step 3 :** Install Ubuntu 18.04 LTS in your Virtualbox
+**Step 3 :** Video tutorial to Install Ubuntu 18.04 LTS in your Virtualbox
 
     -Make sure to choose english keyboard layout
 
-https://www.youtube.com/watch?v=QbmRXJJKsvs
 
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/QbmRXJJKsvs/0.jpg)](https://www.youtube.com/watch?v=QbmRXJJKsvs)
 
 _________________________________________________________
 
