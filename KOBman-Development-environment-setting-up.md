@@ -25,12 +25,17 @@ _________________________________________________________
  -Make sure to choose english keyboard layout
 
 
-
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/QbmRXJJKsvs/0.jpg)](https://www.youtube.com/watch?v=QbmRXJJKsvs)
 
 _________________________________________________________
 
 
+**Step 4 :** How to make Ubuntu full screen 
 
-If you have queries related to the same please pose it in the <a href="https://github.com/EtricKombat/KOBman/issues">issue section </a> 
+ -Make sure to choose english keyboard layout
+
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/RxmGFsaOyks/0.jpg)](https://www.youtube.com/watch?v=RxmGFsaOyks&list=PLr9NCPTFu1LVovPHzEwLZZQW0jFS-iOnz&index=3&t=0s)
+
+
 
