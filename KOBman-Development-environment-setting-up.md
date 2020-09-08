@@ -2,7 +2,7 @@
 
 _________________________________________________________
 
-**Step 1 :** Download Virtual box
+**Step 1 :** Download & Install Virtual box
 
 
 ![image](https://user-images.githubusercontent.com/33585301/92433655-52e2e000-f1bb-11ea-93de-3b9a55490ca6.png)
