@@ -14,7 +14,7 @@ Link : https://www.virtualbox.org/wiki/Downloads
 
 _________________________________________________________
 
-**Step 2 :** Download Ubuntu 18.04 LTS ISO
+**Step 2 :** Install Ubuntu 18.04 LTS ISO in you Virtual box (make sure to choose english keyboard layout)
 
 ![image](https://user-images.githubusercontent.com/33585301/92433745-93daf480-f1bb-11ea-9741-c8c1481c8513.png)
 
