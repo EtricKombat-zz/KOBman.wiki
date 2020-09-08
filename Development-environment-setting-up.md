@@ -2,6 +2,7 @@
 
 # Steps to set up KOBman 
 
+_________________________________________________________
 
 **Step 1 :** Download Virtual box
 
@@ -11,6 +12,7 @@
 
 Link : https://www.virtualbox.org/wiki/Downloads
 
+_________________________________________________________
 
 **Step 2 :** Download Ubuntu 18.04 LTS ISO
 
@@ -18,8 +20,13 @@ Link : https://www.virtualbox.org/wiki/Downloads
 
 Link : https://releases.ubuntu.com/18.04.5/
 
+_________________________________________________________
 
 **Step 3 :** Download Ubuntu 18.04 LTS ISO
 
 
 https://www.youtube.com/watch?v=QbmRXJJKsvs
+
+
+
+_________________________________________________________
