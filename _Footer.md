@@ -1,0 +1,1 @@
+If you have queries related to the same please pose it in the <a href="https://github.com/EtricKombat/KOBman/issues">issue section </a> 
