@@ -22,7 +22,7 @@ _________________________________________________________
 
 **Step 3 :** Video tutorial to Install Ubuntu 18.04 LTS in your Virtualbox
 
-    -Make sure to choose english keyboard layout
+ -Make sure to choose english keyboard layout
 
 
 
@@ -32,4 +32,5 @@ _________________________________________________________
 
 
 
-If you have queries related to the same please pose it in the issue section 
+If you have queries related to the same please pose it in the <a href="https://github.com/EtricKombat/KOBman/issues">issue section </a> 
+
