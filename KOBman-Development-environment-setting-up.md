@@ -22,8 +22,9 @@ _________________________________________________________
 
 **Step 3 :** Video tutorial to Install Ubuntu 18.04 LTS in your Virtualbox
 
- -Make sure to choose english keyboard layout
+- If not able to choose 64-bit machine refer issue : https://github.com/EtricKombat/KOBman/issues/162
 
+ 
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/QbmRXJJKsvs/0.jpg)](https://www.youtube.com/watch?v=QbmRXJJKsvs)
 
@@ -35,6 +36,22 @@ _________________________________________________________
 
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/RxmGFsaOyks/0.jpg)](https://www.youtube.com/watch?v=RxmGFsaOyks&list=PLr9NCPTFu1LVovPHzEwLZZQW0jFS-iOnz&index=3&t=0s)
+
+
+_____________________________________________
+
+
+**Step 5 :** Update your Ubuntu machine 
+
+        apt update -y 
+
+_____________________________________________
+
+**Step 6 : Install git and configure your git details
+
+        apt install git -y
+
+
 
 
 
