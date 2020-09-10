@@ -13,7 +13,8 @@ Known issues :
 _____________________________________________
 
 
-**Step 2 :** Update your Ubuntu machine 
+
+**Step 2 :**  [Update your Ubuntu machine ](https://www.youtube.com/watch?v=zM-_wZ32_L8)
 
         apt update -y 
 
