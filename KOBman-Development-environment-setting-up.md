@@ -26,6 +26,7 @@ _____________________________________________
         git config --global user.name "your git namespace"
         git config --global user.email "your github email"
 
+- [Issue 1 : Problem with the SSL CA cert](https://github.com/EtricKombat/KOBman/issues/163)
 
 _____________________________________________
 
