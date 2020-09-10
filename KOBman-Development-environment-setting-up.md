@@ -6,8 +6,8 @@ _________________________________________________________
 
 Known issues :  
 
-- [If not able to choose 64-bit machine refer issue](https://github.com/EtricKombat/KOBman/issues/162)
-- [How to make Ubuntu full screen ](https://github.com/EtricKombat/KOBman/issues/164)
+- [Issue 1 : If not able to choose 64-bit machine refer issue](https://github.com/EtricKombat/KOBman/issues/162)
+- [Issue 2 : Full screen , copy/paste issue resolve ](https://github.com/EtricKombat/KOBman/issues/164)
 
 
 _____________________________________________
