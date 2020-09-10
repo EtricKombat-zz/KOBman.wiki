@@ -5,3 +5,10 @@ note :
 1. KOBMAN_NAMESPACE CHECK
 2. Branch name change for release.sh , dopublish.sh
 3. gitignore for *.zip file should removed from dist branch 
+
+
+https://github.com/orgs/hyperledgerkochi/projects/3
+
+https://github.com/hyperledgerkochi/KOBman/issues
+
+https://github.com/hyperledgerkochi/KOBman/blob/master/docs/KOBman%20Script%20Review%20Checklist.md
