@@ -31,11 +31,9 @@ _________________________________________________________
 _________________________________________________________
 
 
-**Step 4 :** How to make Ubuntu full screen 
+**Step 4 :**  [How to make Ubuntu full screen ](https://github.com/EtricKombat/KOBman/issues/164)
 
 
-
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/RxmGFsaOyks/0.jpg)](https://www.youtube.com/watch?v=RxmGFsaOyks&list=PLr9NCPTFu1LVovPHzEwLZZQW0jFS-iOnz&index=3&t=0s)
 
 
 _____________________________________________
