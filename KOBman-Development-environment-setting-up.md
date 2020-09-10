@@ -2,52 +2,31 @@
 
 _________________________________________________________
 
-**Step 1 :** Download & Install Virtual box
+**Step 1 :**  [Set up Ubuntu 18.04 in Virtual box ](https://github.com/EtricKombat/KOBman/issues/165)
 
+Known issues :  
 
-![image](https://user-images.githubusercontent.com/33585301/92433655-52e2e000-f1bb-11ea-93de-3b9a55490ca6.png)
-
-
-Link : https://www.virtualbox.org/wiki/Downloads
-
-_________________________________________________________
-
-**Step 2 :** Install Ubuntu 18.04 LTS ISO in you Virtual box (make sure to choose english keyboard layout)
-
-![image](https://user-images.githubusercontent.com/33585301/92433745-93daf480-f1bb-11ea-9741-c8c1481c8513.png)
-
-Link : https://releases.ubuntu.com/18.04.5/
-
-_________________________________________________________
-
-**Step 3 :** Video tutorial to Install Ubuntu 18.04 LTS in your Virtualbox
-
-- If not able to choose 64-bit machine refer issue : https://github.com/EtricKombat/KOBman/issues/162
-
- 
-
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/QbmRXJJKsvs/0.jpg)](https://www.youtube.com/watch?v=QbmRXJJKsvs)
-
-_________________________________________________________
-
-
-**Step 4 :**  [How to make Ubuntu full screen ](https://github.com/EtricKombat/KOBman/issues/164)
-
-
+- [If not able to choose 64-bit machine refer issue](https://github.com/EtricKombat/KOBman/issues/162)
+- [How to make Ubuntu full screen ](https://github.com/EtricKombat/KOBman/issues/164)
 
 
 _____________________________________________
 
 
-**Step 5 :** Update your Ubuntu machine 
+**Step 2 :** Update your Ubuntu machine 
 
         apt update -y 
 
 _____________________________________________
 
-**Step 6 : Install git and configure your git details
+**Step 3 : Install git and configure your github details [pre-requisite : a github account is to be created]
 
         apt install git -y
+        git config --global user.name "your git namespace"
+        git config --global user.email "your github email"
+
+
+
 
 
 
