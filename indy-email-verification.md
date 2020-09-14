@@ -2,18 +2,23 @@ _____________________________________
 
 # indy-email-verification overall view
 
+repo : https://github.com/hyperledgerkochi/indy-email-verification
+
 ![image](https://user-images.githubusercontent.com/33585301/93047934-478c2a80-f67b-11ea-9674-65431850eb47.png)
 
 _____________________________________
 
 # indy-email-verification - Docker overall view
 
+repo : https://github.com/hyperledgerkochi/indy-email-verification/tree/master/docker
 
 ![image](https://user-images.githubusercontent.com/33585301/93047975-5f63ae80-f67b-11ea-941f-d82634d1eaae.png)
 
 _____________________________________
 
 # indy-email-verification - Jenkins overall view
+
+repo : 
 
 ![image](https://user-images.githubusercontent.com/33585301/93048029-84582180-f67b-11ea-8a43-30d65c3a73b0.png)
 _____________________________________
