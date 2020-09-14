@@ -4,6 +4,12 @@ _____________________________________
 
 **Main directory :** https://github.com/hyperledgerkochi/indy-email-verification
 
+**ngork log: ** https://raw.githubusercontent.com/EtricKombat/KOBDevOps/master/indy-email-verification/ngork.md
+
+**manage script log:** https://raw.githubusercontent.com/EtricKombat/KOBDevOps/master/indy-email-verification/manage_script.md
+
+Output: https://github.com/EtricKombat/KOBDevOps/blob/master/indy-email-verification/output.md
+
 ![image](https://user-images.githubusercontent.com/33585301/93047934-478c2a80-f67b-11ea-9674-65431850eb47.png)
 
 _____________________________________
