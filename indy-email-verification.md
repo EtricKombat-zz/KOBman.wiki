@@ -10,15 +10,26 @@ _____________________________________
 
 # indy-email-verification - Docker overall view
 
-repo : https://github.com/hyperledgerkochi/indy-email-verification/tree/master/docker
+Docker directory : https://github.com/hyperledgerkochi/indy-email-verification/tree/master/docker
+
+manage link : https://github.com/hyperledgerkochi/indy-email-verification/blob/master/docker/manage
+docker-compose : https://github.com/hyperledgerkochi/indy-email-verification/blob/master/docker/docker-compose.yml
+Dockerfile : https://github.com/hyperledgerkochi/indy-email-verification/blob/master/docker/email-verification-agent/Dockerfile
 
 ![image](https://user-images.githubusercontent.com/33585301/93047975-5f63ae80-f67b-11ea-941f-d82634d1eaae.png)
+
+
 
 _____________________________________
 
 # indy-email-verification - Jenkins overall view
 
 repo : 
+
+Jenkinsfile : https://github.com/hyperledgerkochi/indy-email-verification/blob/master/jenkins/indy-email-verification/Jenkinsfile
+
+Jenkinsfile.pipeline.paramhttps ://github.com/hyperledgerkochi/indy-email-verification/blob/master/jenkins/indy-email-verification/Jenkinsfile.pipeline.param
+
 
 ![image](https://user-images.githubusercontent.com/33585301/93048029-84582180-f67b-11ea-8a43-30d65c3a73b0.png)
 _____________________________________
