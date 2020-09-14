@@ -21,7 +21,7 @@
 
 <tr><td>requests-2.21.0 </td><td><a href="https://pypi.org/project/requests/">requests pypi</a></td></tr>
 
-<tr><td>six-1.12.0 </td><td></td><a href="https://pypi.org/project/six/">six pypi</a></tr>
+<tr><td>six-1.12.0 </td><td><a href="https://pypi.org/project/six/">six pypi</a></td></tr>
 
 <tr><td>sqlparse-0.3.0 </td><td><a href="https://pypi.org/project/sqlparse/">sqlparse pypi</a></td></tr>
 
