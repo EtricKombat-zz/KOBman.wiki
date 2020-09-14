@@ -1,29 +1,32 @@
-indy email verification
+<table>
+<tr><th>Package/module </th><th>link</th></tr>
 
-Django-2.2.16 
+<tr><td>Django-2.2.16 </td><td><a href="https://pypi.org/project/Django/">Django pypi</a></td></tr>
 
-Pillow-6.2.2 
+<tr><td>Pillow-6.2.2 </td><td><a href="https://pypi.org/project/Pillow/">Pillow pypi</a></td></tr>
 
-certifi-2020.6.20 
+<tr><td>certifi-2020.6.20 </td><td><a href=""https://pypi.org/project/certifi/>certifi pypi</a></td></tr>
 
-chardet-3.0.4 
+<tr><td>chardet-3.0.4 </td><td><a href="https://pypi.org/project/chardet/">chardet pypi</a></td></tr>
 
-gunicorn-19.10.0 
+<tr><td>gunicorn-19.10.0 </td><td><a href="https://pypi.org/project/gunicorn/">gunicorn pypi</a></td></tr>
 
-idna-2.8 
+<tr><td>idna-2.8 </td><td><a href="https://pypi.org/project/idna/">idna pypi</a></td></tr>
 
-psycopg2-2.8.2 
+<tr><td>psycopg2-2.8.2 </td><td><a href="https://pypi.org/project/psycopg2/">psycopg2 pypi</a></td></tr>
 
-pytz-2019.1 
+<tr><td>pytz-2019.1 </td><td><a href="https://pypi.org/project/pytz/">pytz pypi</a></td></tr>
 
-qrcode-6.1 
+<tr><td>qrcode-6.1 </td><td><a href="">pypi</a></td></tr>
 
-requests-2.21.0 
+<tr><td>requests-2.21.0 </td><td><a href="">pypi</a></td></tr>
 
-six-1.12.0 
+<tr><td>six-1.12.0 </td><td></td><a href="">pypi</a></tr>
 
-sqlparse-0.3.0 
+<tr><td>sqlparse-0.3.0 </td><td><a href="">pypi</a></td></tr>
 
-urllib3-1.24.2 
+<tr><td>urllib3-1.24.2 </td><td><a href="">pypi</a></td></tr>
 
-whitenoise-3.3.1
+<tr><td>whitenoise-3.3.1</td><td><a href="">pypi</a></td></tr>
+
+<table>
