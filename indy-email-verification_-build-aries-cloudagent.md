@@ -12,11 +12,13 @@ aries-cloud docker image : https://hub.docker.com/r/bcgovimages/aries-cloudagent
 
 # email-verifier-service
 
+ email-verifier-service docker image : ?
+
 ![image](https://user-images.githubusercontent.com/33585301/93062046-05baae80-f692-11ea-96f9-24d7ce2bee87.png)
 
 # email-verifier-postgres:
 
-email-verifier-postgres image : https://hub.docker.com/_/postgres
+email-verifier-postgres docker image : https://hub.docker.com/_/postgres
 
 ![image](https://user-images.githubusercontent.com/33585301/93062164-2edb3f00-f692-11ea-981e-2f0191cf949b.png)
 
