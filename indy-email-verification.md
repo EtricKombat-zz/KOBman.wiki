@@ -1,0 +1,61 @@
+_____________________________________
+
+# indy-email-verification overall view
+
+![image](https://user-images.githubusercontent.com/33585301/93047934-478c2a80-f67b-11ea-9674-65431850eb47.png)
+
+_____________________________________
+
+# indy-email-verification - Docker overall view
+
+
+![image](https://user-images.githubusercontent.com/33585301/93047975-5f63ae80-f67b-11ea-941f-d82634d1eaae.png)
+
+_____________________________________
+
+# indy-email-verification - Jenkins overall view
+
+![image](https://user-images.githubusercontent.com/33585301/93048029-84582180-f67b-11ea-8a43-30d65c3a73b0.png)
+_____________________________________
+
+# indy-email-verification - Openshift overall view
+
+![image](https://user-images.githubusercontent.com/33585301/93048078-9f2a9600-f67b-11ea-9106-f5667b8962b6.png)
+
+
+_____________________________________
+
+# Proof-configurations
+
+
+![image](https://user-images.githubusercontent.com/33585301/93048307-34c62580-f67c-11ea-9309-74f98a48b015.png)
+
+__________________________________
+
+# Script 
+
+![image](https://user-images.githubusercontent.com/33585301/93048425-72c34980-f67c-11ea-9a8c-d682559a9515.png)
+
+_________________________________________
+
+# email-verification 
+
+![image](https://user-images.githubusercontent.com/33585301/93048520-b5852180-f67c-11ea-94ae-1f8c5657e101.png)
+
+_____________________________
+
+# email-verification services 
+
+![image](https://user-images.githubusercontent.com/33585301/93048692-157bc800-f67d-11ea-84f7-9b537a6882d4.png)
+
+
+
+__________________________
+
+# assets
+
+![image](https://user-images.githubusercontent.com/33585301/93048794-4f4cce80-f67d-11ea-847b-dc1246e53305.png)
+
+
+
+
