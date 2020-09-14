@@ -27,3 +27,6 @@ djfarrelly/maildev docker image : https://hub.docker.com/r/djfarrelly/maildev
 
 ![image](https://user-images.githubusercontent.com/33585301/93062196-3c90c480-f692-11ea-8ddf-dc39a4fffa53.png)
 
+
+SMTP Server + Web Interface for viewing and testing emails during development.
+
