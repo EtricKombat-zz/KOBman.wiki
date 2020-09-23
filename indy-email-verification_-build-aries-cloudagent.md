@@ -6,7 +6,8 @@
 
 # email-verifier-agent:
 
-aries-cloud docker image : https://hub.docker.com/r/bcgovimages/aries-cloudagent
+bcgovimages/aries-cloudagent
+ image : https://hub.docker.com/r/bcgovimages/aries-cloudagent
 
 aries-cloudagent-container github : https://github.com/bcgov/aries-cloudagent-container
 
