@@ -5,6 +5,8 @@ note :
 1. KOBMAN_NAMESPACE CHECK
 2. Branch name change for release.sh , dopublish.sh
 3. gitignore for *.zip file should removed from dist branch 
+4. ./bin/release {version_tag}
+5. ./bin/dopublish {version_tag}
 
 
 https://github.com/orgs/hyperledgerkochi/projects/3
