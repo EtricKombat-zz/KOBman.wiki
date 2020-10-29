@@ -9,6 +9,8 @@ note :
 5. ./bin/dopublish {version_tag}
 6. After release should check the namespace of get.kobman.io file in the dist branch
 
+7. Release process for KOB-email-verificatiion : https://github.com/EtricKombat/KOB-email-verification/pull/7/files
+
 https://github.com/orgs/hyperledgerkochi/projects/3
 
 https://github.com/hyperledgerkochi/KOBman/issues
