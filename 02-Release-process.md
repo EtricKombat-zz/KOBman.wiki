@@ -1,6 +1,7 @@
 # Release process
 
 note : 
+
 0. KOBman dev repo should be in home directorym($HOME)
 1. KOBMAN_NAMESPACE environment variable should "EtricKombat" (echo $KOBMAN_NAMESPACE)
 2. Should be in right branch (eg : git checkout -b feature_branch)
